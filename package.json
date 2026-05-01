@@ -1,0 +1,21 @@
+{
+  "name": "external_pratical_sol",
+  "version": "1.0.0",
+  "description": "URL Shortener using Node.js, Express, and MongoDB",
+  "license": "ISC",
+  "author": "Raghav",
+  "type": "commonjs",
+  "main": "praticle.js",
+  "scripts": {
+    "start": "node praticle.js",
+    "dev": "nodemon praticle.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.3"
+  }
+}
